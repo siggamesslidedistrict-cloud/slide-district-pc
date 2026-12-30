@@ -4,7 +4,9 @@
 
 ## [⬇ Ladda ner spelet](https://github.com/siggamesslidedistrict-cloud/slide-district-pc/releases/latest/download/SlideDistrict-Windows.zip)
 
-Zip-fil, 95 MB. Windows 10 eller 11, 64-bitars. Öppna sidan på datorn, filen går inte att spela i mobilen.
+**Använd länken här ovanför, inte den gröna knappen Code.** Den gröna knappen laddar bara ner den här sidan, utan spelet.
+
+Rätt fil heter **SlideDistrict-Windows.zip** och är 95 MB. Windows 10 eller 11, 64-bitars. Öppna sidan på datorn, filen går inte att spela i mobilen.
 
 ## Så startar du
 
